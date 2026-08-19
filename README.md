@@ -1,18 +1,28 @@
-Simple README.md Template
-# Project Title
+# Distance Between Two Points Calculator
 
 ## Description
-Briefly explain what the program does.
+This program calculates the distance between two points (x1, y1) and (x2, y2) on a 2D plane using input values and a math library.
 
 ## How to Run
-Explain how to open and run the program.
+1. Open the program file in VS Code, Replit, or Google Colab.
+2. Run the program.
+3. Enter the values for x1, y1, x2, and y2.
+4. Check the distance displayed on the screen.
 
 ## Input Needed
-List the values that the user needs to enter.
+- x1
+- y1
+- x2
+- y2
 
 ## Sample Output
-Show an example output.
+Enter x1: 2
+Enter y1: 3
+Enter x2: 7
+Enter y2: 8
+The distance between the two points is: 7.07
 
 ## Author
-Name:
-Section:
+Name: Juan Dela Cruz
+Section: 8-Sampaguita
+
