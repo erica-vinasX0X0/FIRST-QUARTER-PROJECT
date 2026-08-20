@@ -26,3 +26,4 @@ The distance between the two points is: 7.07
 Name: Juan Dela Cruz
 Section: 8-Sampaguita
 
+*** BOLD AND ITALIC ***
